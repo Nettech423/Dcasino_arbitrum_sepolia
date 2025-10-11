@@ -1,0 +1,3 @@
+    chmod +x script.sh
+    git add script.sh
+    git commit -m "Mark script.sh as executable"
